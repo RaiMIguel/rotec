@@ -5,25 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Rotecº | Espaço pessoal de tecnologia</title>
+    <title>Rotecº | Aplicativos e soluções em tecnologia</title>
 
-    <meta name="description" content="Rotecº é o espaço pessoal de tecnologia de Raí Miguel, reunindo projetos, desenvolvimento, redes, infraestrutura, automação e experiências na área.">
+    <meta name="description" content="A Rotecº desenvolve aplicativos e ferramentas que resolvem problemas do dia a dia: finanças pessoais, redes, transporte escolar e estudos.">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="/styles.css?v=2">
+    <link rel="stylesheet" href="/styles.css?v=8">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/imagens/favicon-32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/imagens/favicon-16.png?v=2">
+    <link rel="icon" href="/favicon.ico?v=2">
+    <link rel="apple-touch-icon" href="/assets/imagens/favicon.png?v=2">
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 
-    <!-- FAVICON -->
-    <link rel="icon" href="/assets/imagens/favicon2.png" type="image/png">
-    <link rel="apple-touch-icon" href="/assets/imagens/favicon2.png">
-    <link rel="icon" sizes="192x192" href="/assets/imagens/favicon2.png">
-    <link rel="icon" sizes="512x512" href="/assets/imagens/favicon2.png">
 
     <!-- OPEN GRAPH -->
-    <meta property="og:title" content="Rotecº | Espaço pessoal de tecnologia">
+    <meta property="og:title" content="Rotecº | Aplicativos e soluções em tecnologia">
 
-    <meta property="og:description" content="Projetos, desenvolvimento, redes, automação e experiências construídas na prática.">
+    <meta property="og:description" content="A Rotecº desenvolve aplicativos e ferramentas que resolvem problemas do dia a dia: finanças pessoais, redes, transporte escolar e estudos.">
 
     <meta property="og:image" content="https://rotecbr.com.br/assets/imagens/rotec.png">
 
@@ -38,7 +39,7 @@
         "@type": "WebSite",
         "name": "Rotecº",
         "url": "https://rotecbr.com.br",
-        "description": "Espaço pessoal de tecnologia de Raí Miguel, reunindo projetos, desenvolvimento, redes, infraestrutura e automação."
+        "description": "A Rotecº desenvolve aplicativos e ferramentas que resolvem problemas do dia a dia: finanças pessoais, redes, transporte escolar e estudos."
     }
     </script>
 </head>
@@ -78,9 +79,14 @@
         </h1>
 
         <p class="hero-subtitle">
-            <strong>Meu espaço pessoal de tecnologia.</strong><br>
-            Projetos, desenvolvimento, redes, experiências e conhecimentos
+            <strong>Aplicativos e soluções em tecnologia.</strong><br>
+            Ferramentas criadas a partir de problemas reais, para facilitar o dia a dia.
         </p>
+
+        <div class="hero-botoes">
+            <a href="#aplicativos" class="btn-metricas">Conheça os aplicativos</a>
+            <a href="/contato/" class="btn-contorno">Fale com a Rotecº</a>
+        </div>
 
     </section>
 
@@ -91,24 +97,16 @@
         <div class="container">
 
             <p class="sobre-texto">
-                A <strong>ROTECº</strong> é meu espaço pessoal de tecnologia,
-                criado para reunir projetos, experiências, estudos e soluções
-                que desenvolvo ao longo da minha trajetória.
+                A <strong>Rotecº</strong> desenvolve aplicativos e ferramentas que
+                nascem de necessidades reais: organizar as finanças, configurar uma
+                rede com segurança, gerir o transporte escolar e estudar para o
+                vestibulinho.
             </p>
 
             <p class="sobre-texto">
-                Aqui compartilho conteúdos relacionados a
-                <strong>desenvolvimento de software</strong>,
-                <strong>redes</strong>,
-                <strong>infraestrutura</strong> e
-                <strong>suporte técnico</strong>, além de ferramentas e projetos
-                criados a partir de necessidades e problemas encontrados na prática.
-            </p>
-
-            <p class="sobre-texto">
-                Também estou aberto ao desenvolvimento de
-                <strong>soluções e automações personalizadas</strong>
-                para necessidades específicas.
+                Cada projeto é pensado para ser <strong>simples de usar</strong>,
+                <strong>seguro</strong> e útil de verdade para quem está do outro
+                lado da tela.
             </p>
 
         </div>
@@ -116,36 +114,97 @@
     </section>
 
 
-    <!-- MÉTRICAS -->
-    <section class="metricas">
+    <!-- APLICATIVOS -->
+    <section class="aplicativos" id="aplicativos">
 
-        <h2 class="metricas-titulo">
-            Um pouco do que já construí
-        </h2>
+        <div class="container">
 
-        <div class="metricas-grid">
+            <h2 class="titulo-servicos">
+                Nossos aplicativos
+            </h2>
 
-            <div class="metrica-item">
-                <h3 class="metrica-numero">+10</h3>
-                <p class="metrica-label">Projetos</p>
+            <p class="descricao-servicos">
+                Conheça o que a Rotecº já colocou no mundo.
+            </p>
+
+            <div class="apps-grid">
+
+                <div class="app-card">
+
+                    <img src="/assets/imagens/projetorallet.png" alt="Rallet">
+
+                    <h3>Rallet</h3>
+
+                    <p class="app-plataforma">Android</p>
+
+                    <p class="app-descricao">Finanças pessoais organizadas no celular.</p>
+
+                    <div class="app-acoes">
+                        <span class="tag">Beta</span>
+                        <a href="/rallet/" class="portfolio-link">Saiba mais</a>
+                    </div>
+
+                </div>
+
+                <div class="app-card">
+
+                    <img src="/assets/imagens/projetorallback.png" alt="Rallback">
+
+                    <h3>Rallback</h3>
+
+                    <p class="app-plataforma">Windows</p>
+
+                    <p class="app-descricao">Mudanças de IP com retorno automático para o DHCP.</p>
+
+                    <div class="app-acoes">
+                        <span class="tag">Estável</span>
+                        <a href="/rallback/" class="portfolio-link">Saiba mais</a>
+                    </div>
+
+                </div>
+
+                <div class="app-card">
+
+                    <img src="/assets/imagens/projetovanle.png" alt="Vanle">
+
+                    <h3>Vanle</h3>
+
+                    <p class="app-plataforma">Android</p>
+
+                    <p class="app-descricao">Gestão do transporte escolar para motoristas e pais.</p>
+
+                    <div class="app-acoes">
+                        <span class="tag">Em testes</span>
+                        <a href="/vanle/" class="portfolio-link">Saiba mais</a>
+                    </div>
+
+                </div>
+
+                <div class="app-card">
+
+                    <img src="/assets/imagens/projetoraduc.png" alt="Raduc">
+
+                    <h3>Raduc</h3>
+
+                    <p class="app-plataforma">Web</p>
+
+                    <p class="app-descricao">Trilhas e simulados para vestibulinhos.</p>
+
+                    <div class="app-acoes">
+                        <span class="tag">Beta</span>
+                        <a href="/raduc/" class="portfolio-link">Saiba mais</a>
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="metrica-item">
-                <h3 class="metrica-numero">+4</h3>
-                <p class="metrica-label">Clientes Atendidos</p>
+            <div class="secao-botao">
+                <a href="/portfolio/" class="btn-metricas">
+                    Ver portfólio completo
+                </a>
             </div>
 
-            <div class="metrica-item">
-                <h3 class="metrica-numero">+200</h3>
-                <p class="metrica-label">Horas de Desenvolvimento</p>
-            </div>
-
-        </div>
-
-        <div class="metricas-botao">
-            <a href="/sobre/" class="btn-metricas">
-                Conheça minha trajetória
-            </a>
         </div>
 
     </section>
@@ -157,13 +216,12 @@
         <div class="container">
 
             <h2 class="titulo-servicos">
-                Serviços personalizados
+                Projetos sob medida
             </h2>
 
             <p class="descricao-servicos">
-                Além dos projetos que desenvolvo e compartilho por aqui,
-                também estou aberto a trabalhos personalizados em tecnologia,
-                desenvolvidos de acordo com a necessidade de cada projeto.
+                Além dos próprios aplicativos, a Rotecº também desenvolve soluções
+                personalizadas, de acordo com a necessidade de cada cliente.
             </p>
 
             <div class="servicos-grid">
@@ -206,12 +264,16 @@
 
             </div>
 
+
+            <div class="secao-botao">
+                <a href="/contato/" class="btn-metricas">
+                    Solicitar um projeto
+                </a>
+            </div>
+
         </div>
 
     </section>
-
-
-    <script src="/script.js"></script>
 
 
     <!-- FOOTER -->
@@ -223,10 +285,9 @@
             <div class="footer-col">
 
                 <p class="footer-descricao">
-                    A Rotecº é meu espaço pessoal de tecnologia,
-                    onde compartilho projetos, experiências, estudos
-                    e soluções desenvolvidas nas áreas de software,
-                    redes, infraestrutura e automação.
+                    A Rotecº desenvolve aplicativos, ferramentas e soluções
+                    em tecnologia, criados a partir de problemas reais
+                    do dia a dia.
                 </p>
 
                 <img
@@ -262,6 +323,8 @@
                 <ul>
                     <li><a href="/rallet/">Rallet</a></li>
                     <li><a href="/rallback/">Rallback</a></li>
+                    <li><a href="/vanle/">Vanle</a></li>
+                    <li><a href="/raduc/">Raduc</a></li>
                 </ul>
 
             </div>
@@ -275,8 +338,8 @@
                 <p>
                     <strong>Paulista – PE</strong><br>
                     Tel: +55 81 97910-5271<br>
-                    Email: rotecbr.tech@gmail.com<br>
-                    Instagram: @rotec.br
+                    Email: rotecbr.apps@gmail.com<br>
+                    Instagram: <a href="https://www.instagram.com/rotec.br/" target="_blank" rel="noopener">@rotec.br</a>
                 </p>
 
             </div>
@@ -290,6 +353,9 @@
 
     </footer>
 
+
+    <script src="/script.js"></script>
+
 </body>
 
-</html>
+</html>
